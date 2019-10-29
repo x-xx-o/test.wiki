@@ -1,5 +1,3 @@
-# Mise an attente
-
 ## Mettre le ticket en cours en attente
 1. Cliquer sur *Attente*
 2. Le ticket se vide et le bouton *Attente* devient *Reprise* et vire au bleu pour indiquer qu'il est possible de reprendre un ticket en attente
