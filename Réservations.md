@@ -1,5 +1,3 @@
-# Réservations
-
 ## Créer une réservation
 
 1. Ajouter des produits au ticket
